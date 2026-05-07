@@ -1,0 +1,16 @@
+2026-05-07 10:38:42,488 [Retrain] ==================================================
+2026-05-07 10:38:42,489 [Retrain]   GridMind Auto-Retraining Pipeline
+2026-05-07 10:38:42,490 [Retrain]   07 May 2026, 10:38 IST
+2026-05-07 10:38:42,490 [Retrain] ==================================================
+2026-05-07 10:38:42,491 [Retrain] No feedback log found.
+2026-05-07 10:38:42,492 [Retrain] Not enough feedback (< 3 records). Use --force to override.
+2026-05-07 19:00:57,798 [Retrain] ==================================================
+2026-05-07 19:00:57,799 [Retrain]   GridMind Auto-Retraining Pipeline
+2026-05-07 19:00:57,800 [Retrain]   07 May 2026, 19:00 IST
+2026-05-07 19:00:57,800 [Retrain] ==================================================
+2026-05-07 19:00:57,809 [Retrain] Feedback: 2 records — 2 confirmed, 0 false alarms
+2026-05-07 19:00:57,810 [Retrain] Generating meter data...
+2026-05-07 19:01:23,815 [Retrain] Retraining TheftDetector...
+2026-05-07 19:01:23,840 [Retrain] Contamination: 0.040
+2026-05-07 19:01:25,902 [Retrain] Retraining DemandForecaster...
+2026-05-07 19:01:28,970 [Retrain] Post-retrain alerts: 2 (2 HIGH)
